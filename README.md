@@ -1,6 +1,14 @@
-# Awesome-In-Database-AI-SQL-Functions
+![Awesome In-Database AI SQL Functions](assets/banner.svg)
 
-## Top In-Database AI SQL Functions Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🧠 Awesome-In-Database-AI-SQL-Functions
+
+## 🚀 Top In-Database AI SQL Functions Ecosystem
 
 
 
@@ -28,124 +36,67 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global in-database AI and AI-native analytics market is estimated at **$15B–$25B+** in 2026 and growing rapidly as enterprises move LLM inference and vector search directly into existing data warehouses and operational databases. The sector is **moderately concentrated** at the top—dominated by hyperscalers and cloud data platforms (Google BigQuery, Databricks, Snowflake)—while remaining **highly fragmented** across specialized open-source extensions, serverless Postgres providers, and streaming AI engines.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
+| Platform | Description | Pricing (Starting Tier) | Free Tier Limit | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google BigQuery ML (BQML)](https://google.com)** | Cloud data warehouse SQL extensions (`ML.GENERATE_TEXT`, `ML.GENERATE_EMBEDDING`, `ML.PREDICT`) invoking Vertex AI Gemini models and training ML models directly in SQL. | **$6.25 / TiB** scanned (on-demand US regions) | **Free forever:** 1 TiB/month query processing + 10 GB/month active storage | **~$3.5T–$3.6T** market cap (~$402.8B annual revenue, Alphabet) |
+| **[Databricks AI Functions (`ai_query`, `ai_summarize`, `ai_extract`)](https://databricks.com)** | Built-in SQL functions running batch and real-time LLM inference, classification, translation, and entity extraction directly on Lakehouse tables via Unity Catalog endpoints. | **$0.15 / DBU** (Jobs Compute) / **$0.22 / DBU** (SQL) + cloud VM/storage | **14-day free trial** with ~$400 in DBU credits (cloud infra billed separately) | **$236B** valuation ($8B+ annual revenue run-rate) |
+| **[Snowflake Cortex AI SQL](https://snowflake.com)** | Serverless SQL functions (`COMPLETE`, `EMBED_TEXT`, `SENTIMENT`, `TRANSLATE`, `EXTRACT_ANSWER`) executing managed frontier LLMs and embedding models securely inside Snowflake. | **$2.00 / credit** (Standard Edition, AWS US East) + ~$23/TB/mo storage | **30-day free trial** with **$400** in free usage credits | **~$104B–$105B** market cap (~$4.68B annual revenue) |
+| **[Confluent Cloud (Apache Flink AI Model Inference)](https://confluent.io)** | Cloud streaming platform enabling real-time `ML_PREDICT` SQL calls against OpenAI, Bedrock, and Vertex AI directly inside continuous Flink SQL streams. | **$0/mo** Basic (scales to zero); **$385+/mo** Standard (via eCKUs) | **30-day free trial** with **$400** in free credits | **~$11B** market cap (pre-IBM acquisition; ~$1.16B annual revenue) |
+| **[Supabase AI (`pgvector` & Automatic Embeddings)](https://supabase.com)** | Open-source Firebase alternative offering managed Postgres vector search, Edge Function embedding triggers, and hybrid semantic/keyword SQL search. | **$25 / month** (Pro Plan, includes $10 compute credit, 8 GB DB, 100K MAUs) | **Free forever:** 2 active projects, 500 MB DB, 50K MAUs, 1 GB storage, 5 GB egress, 500K Edge Function invocations/mo (pauses after 1 week inactivity) | **$10.5B** valuation ($1.19B total funding) |
+| **[Redpanda (Data Transforms & AI Pipelines)](https://redpanda.com)** | Kafka-compatible streaming data platform executing Wasm and AI enrichment functions directly on streaming topics with Iceberg lakehouse integration. | **Pay-as-you-go Serverless** (no base cluster fee); Dedicated / BYOC for production | **30-day free trial** with **$100** in cloud credits (no card required); Community Edition free up to 50 CPU cores | **$1B** valuation ($266M total funding; ~$10M–$30M est. ARR) |
+| **[Neon (Serverless Postgres + `pgvector` / `pgai`)](https://neon.tech)** | Serverless PostgreSQL platform providing instant branching, HNSW vector indexing, and automated embedding workflows for AI-native applications. | **~$0.106 / CU-hour** compute + **$0.35 / GB-month** storage (Launch plan) | **Free forever:** 100 projects, 100 CU-hours/project, 1 GB storage/project, 10 branches/project (scales to zero after 5 min) | **~$1B** (acquired by Databricks for ~$1B; $130M–$140M+ prior funding) |
+| **[MotherDuck (`prompt()` & DuckDB AI)](https://motherduck.com)** | Serverless cloud DuckDB platform offering native SQL `prompt()` functions, embedding generation, and hybrid local/cloud AI analytics over Parquet and relational tables. | **$250 / month** (Business Plan) + **$0.60/hr** (Pulse compute) & **$0.04/GB-mo** storage | **Free forever (Lite):** 3 internal users, 2 service accounts, 10 GB storage, 10 hours/month Pulse compute | **$400M** valuation ($100M–$133M total funding; ~$10M–$13M est. ARR) |
+| **[MindsDB Cloud](https://mindsdb.com)** | Managed AI data federation platform unifying 200+ databases and SaaS apps into virtual SQL tables (`CREATE MODEL`, `CREATE KNOWLEDGE_BASE`) for real-time LLM and ML queries. | **$7.50 / month** (Plus Plan; Pro starts at **$25 / month**) | **Free forever:** Limited to MindsHub Agents chat UI only (API & custom model executions require paid tier/credits) | **~$160M** valuation ($53.7M total funding) |
+| **[PostgresML Cloud](https://postgresml.org)** | Managed GPU-accelerated PostgreSQL cloud executing Hugging Face LLMs, embeddings, and XGBoost/LightGBM models directly inside SQL queries with zero network hop. | **Usage-based** serverless/dedicated GPU & CPU compute (beyond free tier) | **Free forever** Serverless tier with GPU access for prototyping + **$100** signup trial credits | **$4.7M** seed funding (Hyperparam Inc.; valuation undisclosed) |
 
 
-## SaaS/Hosted Platforms
 
+## 🛠️ Open-Source GitHub Projects
 
+Sorted by GitHub stars (descending):
 
-- **[Databricks AI Functions (`ai_query`, `ai_summarize`, `ai_extract`)](https://databricks.com)**  
+- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+  MIT-licensed in-process analytical SQL database supporting vector similarity search (`vss`), `prompt()` AI extensions, and local/cloud LLM & embedding workflows over Parquet and relational tables.
 
-  Built-in SQL functions running batch and real-time LLM inference, classification, translation, and entity extraction directly on Lakehouse tables via Unity Catalog endpoints.
-
-
-
-- **[Snowflake Cortex AI SQL](https://snowflake.com)**  
-
-  Serverless SQL functions (`COMPLETE`, `EMBED_TEXT`, `SENTIMENT`, `TRANSLATE`, `EXTRACT_ANSWER`) executing managed frontier LLMs and embedding models securely inside Snowflake.
-
-
-
-- **[Google BigQuery ML (BQML)](https://google.com)**  
-
-  Cloud data warehouse SQL extensions (`ML.GENERATE_TEXT`, `ML.GENERATE_EMBEDDING`, `ML.PREDICT`) invoking Vertex AI Gemini models and training ML models directly in SQL.
-
-
-
-- **[MotherDuck (`prompt()` & DuckDB AI)](https://motherduck.com)**  
-
-  Serverless cloud DuckDB platform offering native SQL `prompt()` functions, embedding generation, and hybrid local/cloud AI analytics over Parquet and relational tables.
-
-
-
-- **[MindsDB Cloud](https://mindsdb.com)**  
-
-  Managed AI data federation platform unifying 200+ databases and SaaS apps into virtual SQL tables (`CREATE MODEL`, `CREATE KNOWLEDGE_BASE`) for real-time LLM and ML queries.
-
-
-
-- **[Redpanda (Data Transforms & AI Pipelines)](https://redpanda.com)**  
-
-  Kafka-compatible streaming data platform executing Wasm and AI enrichment functions directly on streaming topics with Iceberg lakehouse integration.
-
-
-
-- **[Confluent Cloud (Apache Flink AI Model Inference)](https://confluent.io)**  
-
-  Cloud streaming platform enabling real-time `ML_PREDICT` SQL calls against OpenAI, Bedrock, and Vertex AI directly inside continuous Flink SQL streams.
-
-
-
-- **[Neon (Serverless Postgres + `pgvector` / `pgai`)](https://neon.tech)**  
-
-  Serverless PostgreSQL platform providing instant branching, HNSW vector indexing, and automated embedding workflows for AI-native applications.
-
-
-
-- **[Supabase AI (`pgvector` & Automatic Embeddings)](https://supabase.com)**  
-
-  Open-source Firebase alternative offering managed Postgres vector search, Edge Function embedding triggers, and hybrid semantic/keyword SQL search.
-
-
-
-- **[PostgresML Cloud](https://postgresml.org)**  
-
-  Managed GPU-accelerated PostgreSQL cloud executing Hugging Face LLMs, embeddings, and XGBoost/LightGBM models directly inside SQL queries with zero network hop.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[PostgresML (`postgresml/postgresml`)](https://github.com)**  
-
-  MIT-licensed PostgreSQL extension embedding Hugging Face transformers, LLMs, text-to-SQL, embeddings (`pgml.embed`), and tabular ML (`pgml.train`) directly inside Postgres C/Rust memory space.
-
-
-
-- **[Timescale pgai (`timescale/pgai`)](https://github.com)**  
-
-  PostgreSQL-licensed extension bringing AI workflows into Postgres with SQL functions (`ai.ollama_generate`, `ai.openai_chat_complete`, `ai.vectorizer`) to auto-sync table changes into vector embeddings.
-
-
-
-- **[pgvector (`pgvector/pgvector`)](https://github.com)**  
-
-  PostgreSQL-licensed open-source vector similarity search extension adding `vector`, `halfvec`, and `sparsevec` types with HNSW and IVFFlat indexes for SQL nearest-neighbor queries.
-
-
-
-- **[pgvectorscale (`timescale/pgvectorscale`)](https://github.com)**  
-
-  PostgreSQL-licensed Rust extension built on `pgvector` introducing StreamingDiskANN indexing and Statistical Binary Quantization (SBQ) for high-scale, low-latency SQL vector search.
-
-
-
-- **[MindsDB (`mindsdb/mindsdb`)](https://github.com)**  
-
+- **[MindsDB (`mindsdb/mindsdb`)](https://github.com/mindsdb/mindsdb)** [![GitHub stars](https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white)](https://github.com/mindsdb/mindsdb/stargazers)  
   ELv2 / open-source AI layer for databases allowing developers to connect OpenAI, Ollama, Hugging Face, and LangChain models as virtual SQL tables and automated AI agents.
 
+- **[pgvector (`pgvector/pgvector`)](https://github.com/pgvector/pgvector)** [![GitHub stars](https://img.shields.io/github/stars/pgvector/pgvector?style=social&color=white)](https://github.com/pgvector/pgvector/stargazers)  
+  PostgreSQL-licensed open-source vector similarity search extension adding `vector`, `halfvec`, and `sparsevec` types with HNSW and IVFFlat indexes for SQL nearest-neighbor queries.
 
+- **[Vanna (`vanna-ai/vanna`)](https://github.com/vanna-ai/vanna)** [![GitHub stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers)  
+  MIT-licensed RAG-based Text-to-SQL framework that trains on your schema/documentation and generates accurate SQL queries across Snowflake, BigQuery, Postgres, and DuckDB.
 
-- **[Superduper (`superduper-io/superduper`)](https://github.com)**  
+- **[Wren AI (`Canner/WrenAI`)](https://github.com/Canner/WrenAI)** [![GitHub stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
+  AGPL-3.0 open-source GenBI and semantic SQL agent that connects to databases and data warehouses to turn natural language into governed SQL, charts, and insights.
 
+- **[PostgresML (`postgresml/postgresml`)](https://github.com/postgresml/postgresml)** [![GitHub stars](https://img.shields.io/github/stars/postgresml/postgresml?style=social&color=white)](https://github.com/postgresml/postgresml/stargazers)  
+  MIT-licensed PostgreSQL extension embedding Hugging Face transformers, LLMs, text-to-SQL, embeddings (`pgml.embed`), and tabular ML (`pgml.train`) directly inside Postgres C/Rust memory space.
+
+- **[Timescale pgai (`timescale/pgai`)](https://github.com/timescale/pgai)** [![GitHub stars](https://img.shields.io/github/stars/timescale/pgai?style=social&color=white)](https://github.com/timescale/pgai/stargazers)  
+  PostgreSQL-licensed extension bringing AI workflows into Postgres with SQL functions (`ai.ollama_generate`, `ai.openai_chat_complete`, `ai.vectorizer`) to auto-sync table changes into vector embeddings.
+
+- **[Superduper (`superduper-io/superduper`)](https://github.com/superduper-io/superduper)** [![GitHub stars](https://img.shields.io/github/stars/superduper-io/superduper?style=social&color=white)](https://github.com/superduper-io/superduper/stargazers)  
   Apache-2.0 open-source Python framework integrating AI models, vector search, and incremental inference pipelines directly on top of PostgreSQL, MongoDB, Snowflake, and DuckDB.
 
+- **[pgvectorscale (`timescale/pgvectorscale`)](https://github.com/timescale/pgvectorscale)** [![GitHub stars](https://img.shields.io/github/stars/timescale/pgvectorscale?style=social&color=white)](https://github.com/timescale/pgvectorscale/stargazers)  
+  PostgreSQL-licensed Rust extension built on `pgvector` introducing StreamingDiskANN indexing and Statistical Binary Quantization (SBQ) for high-scale, low-latency SQL vector search.
 
-
-- **[EvaDB (`georgia-tech-db/evadb`)](https://github.com)**  
-
+- **[EvaDB (`georgia-tech-db/evadb`)](https://github.com/georgia-tech-db/evadb)** [![GitHub stars](https://img.shields.io/github/stars/georgia-tech-db/evadb?style=social&color=white)](https://github.com/georgia-tech-db/evadb/stargazers)  
   Apache-2.0 open-source AI-relational database system enabling SQL queries over unstructured videos, PDFs, images, and text using user-defined deep learning and LLM functions.
 
 
@@ -222,4 +173,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 - **[DB-GPT (`eosphoros-ai/DB-GPT`)](https://github.com)** for an Apache-2.0 open-source AI-native data app framework providing Text-to-SQL, AWEL data workflows, and multi-database RAG.
 
-- **[PostgreSQL Python/HTTP UDFs (`pramsey/pgsql-http`)](https://github.com)** for calling any OpenAI-compatible or local vLLM/Ollama REST inference endpoint directly inside native Postgres SQL queries.
+- **[PostgreSQL Python/HTTP UDFs (`pramsey/pgsql-http`)](https://github.com/pramsey/pgsql-http)** for calling any OpenAI-compatible or local vLLM/Ollama REST inference endpoint directly inside native Postgres SQL queries.
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-In-Database-AI-SQL-Functions&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-In-Database-AI-SQL-Functions&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome-In-Database-AI-SQL-Functions**! 🙏  
+If you found this list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new projects or updates
+- 📢 **Sharing** it with your team and community
+- ☕ **Buying me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
