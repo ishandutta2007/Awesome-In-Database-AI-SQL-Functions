@@ -67,36 +67,36 @@ The global in-database AI and AI-native analytics market is estimated at **$15B�
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   MIT-licensed in-process analytical SQL database supporting vector similarity search (`vss`), `prompt()` AI extensions, and local/cloud LLM & embedding workflows over Parquet and relational tables.
 
-- **[MindsDB (`mindsdb/mindsdb`)](https://github.com/mindsdb/mindsdb)** [![GitHub stars](https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white)](https://github.com/mindsdb/mindsdb/stargazers)  
+- **[MindsDB (`mindsdb/mindsdb`)](https://github.com/mindsdb/mindsdb)** [![GitHub_Stars](https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white)](https://github.com/mindsdb/mindsdb/stargazers)  
   ELv2 / open-source AI layer for databases allowing developers to connect OpenAI, Ollama, Hugging Face, and LangChain models as virtual SQL tables and automated AI agents.
 
-- **[pgvector (`pgvector/pgvector`)](https://github.com/pgvector/pgvector)** [![GitHub stars](https://img.shields.io/github/stars/pgvector/pgvector?style=social&color=white)](https://github.com/pgvector/pgvector/stargazers)  
+- **[pgvector (`pgvector/pgvector`)](https://github.com/pgvector/pgvector)** [![GitHub_Stars](https://img.shields.io/github/stars/pgvector/pgvector?style=social&color=white)](https://github.com/pgvector/pgvector/stargazers)  
   PostgreSQL-licensed open-source vector similarity search extension adding `vector`, `halfvec`, and `sparsevec` types with HNSW and IVFFlat indexes for SQL nearest-neighbor queries.
 
-- **[Vanna (`vanna-ai/vanna`)](https://github.com/vanna-ai/vanna)** [![GitHub stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers)  
+- **[Vanna (`vanna-ai/vanna`)](https://github.com/vanna-ai/vanna)** [![GitHub_Stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers)  
   MIT-licensed RAG-based Text-to-SQL framework that trains on your schema/documentation and generates accurate SQL queries across Snowflake, BigQuery, Postgres, and DuckDB.
 
-- **[Wren AI (`Canner/WrenAI`)](https://github.com/Canner/WrenAI)** [![GitHub stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
+- **[Wren AI (`Canner/WrenAI`)](https://github.com/Canner/WrenAI)** [![GitHub_Stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
   AGPL-3.0 open-source GenBI and semantic SQL agent that connects to databases and data warehouses to turn natural language into governed SQL, charts, and insights.
 
-- **[PostgresML (`postgresml/postgresml`)](https://github.com/postgresml/postgresml)** [![GitHub stars](https://img.shields.io/github/stars/postgresml/postgresml?style=social&color=white)](https://github.com/postgresml/postgresml/stargazers)  
+- **[PostgresML (`postgresml/postgresml`)](https://github.com/postgresml/postgresml)** [![GitHub_Stars](https://img.shields.io/github/stars/postgresml/postgresml?style=social&color=white)](https://github.com/postgresml/postgresml/stargazers)  
   MIT-licensed PostgreSQL extension embedding Hugging Face transformers, LLMs, text-to-SQL, embeddings (`pgml.embed`), and tabular ML (`pgml.train`) directly inside Postgres C/Rust memory space.
 
-- **[Timescale pgai (`timescale/pgai`)](https://github.com/timescale/pgai)** [![GitHub stars](https://img.shields.io/github/stars/timescale/pgai?style=social&color=white)](https://github.com/timescale/pgai/stargazers)  
+- **[Timescale pgai (`timescale/pgai`)](https://github.com/timescale/pgai)** [![GitHub_Stars](https://img.shields.io/github/stars/timescale/pgai?style=social&color=white)](https://github.com/timescale/pgai/stargazers)  
   PostgreSQL-licensed extension bringing AI workflows into Postgres with SQL functions (`ai.ollama_generate`, `ai.openai_chat_complete`, `ai.vectorizer`) to auto-sync table changes into vector embeddings.
 
-- **[Superduper (`superduper-io/superduper`)](https://github.com/superduper-io/superduper)** [![GitHub stars](https://img.shields.io/github/stars/superduper-io/superduper?style=social&color=white)](https://github.com/superduper-io/superduper/stargazers)  
+- **[Superduper (`superduper-io/superduper`)](https://github.com/superduper-io/superduper)** [![GitHub_Stars](https://img.shields.io/github/stars/superduper-io/superduper?style=social&color=white)](https://github.com/superduper-io/superduper/stargazers)  
   Apache-2.0 open-source Python framework integrating AI models, vector search, and incremental inference pipelines directly on top of PostgreSQL, MongoDB, Snowflake, and DuckDB.
 
-- **[pgvectorscale (`timescale/pgvectorscale`)](https://github.com/timescale/pgvectorscale)** [![GitHub stars](https://img.shields.io/github/stars/timescale/pgvectorscale?style=social&color=white)](https://github.com/timescale/pgvectorscale/stargazers)  
+- **[pgvectorscale (`timescale/pgvectorscale`)](https://github.com/timescale/pgvectorscale)** [![GitHub_Stars](https://img.shields.io/github/stars/timescale/pgvectorscale?style=social&color=white)](https://github.com/timescale/pgvectorscale/stargazers)  
   PostgreSQL-licensed Rust extension built on `pgvector` introducing StreamingDiskANN indexing and Statistical Binary Quantization (SBQ) for high-scale, low-latency SQL vector search.
 
-- **[EvaDB (`georgia-tech-db/evadb`)](https://github.com/georgia-tech-db/evadb)** [![GitHub stars](https://img.shields.io/github/stars/georgia-tech-db/evadb?style=social&color=white)](https://github.com/georgia-tech-db/evadb/stargazers)  
+- **[EvaDB (`georgia-tech-db/evadb`)](https://github.com/georgia-tech-db/evadb)** [![GitHub_Stars](https://img.shields.io/github/stars/georgia-tech-db/evadb?style=social&color=white)](https://github.com/georgia-tech-db/evadb/stargazers)  
   Apache-2.0 open-source AI-relational database system enabling SQL queries over unstructured videos, PDFs, images, and text using user-defined deep learning and LLM functions.
 
 
